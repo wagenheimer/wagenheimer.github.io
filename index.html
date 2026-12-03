@@ -3,14 +3,175 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>King's Valley 2 - project site</title>
-<link rel="canonical" href="https://wagenheimer.github.io/kings-valley-2/">
-<meta name="robots" content="noindex">
-<meta http-equiv="refresh" content="0; url=/kings-valley-2/">
-<script>location.replace("/kings-valley-2/");</script>
-<style>body{background:#0b0907;color:#e8dcc8;font-family:system-ui,sans-serif;display:grid;place-items:center;height:100vh;margin:0}a{color:#f5c451}</style>
+<title>MSX projects - King's Valley I, King's Valley II and MSXScope</title>
+<meta name="description" content="Three open-source MSX projects: the King's Valley I reconstruction, the King's Valley II remake and MSXScope, the music player that extracts soundtracks from cartridges.">
+<link rel="canonical" href="https://wagenheimer.github.io/">
+<meta name="theme-color" content="#0d1117">
+<meta name="author" content="wagenheimer">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MSX projects">
+<meta property="og:title" content="MSX projects - King's Valley I, King's Valley II and MSXScope">
+<meta property="og:description" content="Open-source remakes and tools built from the cartridge: King's Valley I, King's Valley II and MSXScope.">
+<meta property="og:url" content="https://wagenheimer.github.io/">
+<meta property="og:image" content="https://wagenheimer.github.io/assets/banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MSX projects: King's Valley I, King's Valley II and MSXScope">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MSX projects - King's Valley I, King's Valley II and MSXScope">
+<meta name="twitter:description" content="Open-source remakes and tools built from the cartridge.">
+<meta name="twitter:image" content="https://wagenheimer.github.io/assets/banner.png">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "MSX projects",
+  "url": "https://wagenheimer.github.io/",
+  "description": "Open-source MSX projects: the King's Valley I reconstruction, the King's Valley II remake and MSXScope.",
+  "hasPart": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "King's Valley II remake",
+      "url": "https://wagenheimer.github.io/kings-valley-2/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "King's Valley I reconstruction",
+      "url": "https://wagenheimer.github.io/kings-valley-1/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MSXScope",
+      "url": "https://wagenheimer.github.io/MsxAudio/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<p>Redirecting to <a href="/kings-valley-2/">King's Valley 2</a>...</p>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span>MSX projects</span>
+    </a>
+    <nav aria-label="Main">
+      <a href="https://wagenheimer.com/blog">Blog</a>
+      <a href="https://github.com/wagenheimer">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero wrap">
+    <p class="eyebrow">King's Valley I &middot; King's Valley II &middot; MSXScope</p>
+    <h1>Three projects, one obsession: the MSX</h1>
+    <p class="lede">
+      Remakes and tools built by measuring the original hardware instead of guessing: the 1985 original,
+      its 1988 sequel and a player that pulls the soundtrack out of a cartridge.
+    </p>
+    <img class="hero-banner" src="assets/banner.png" alt="MSX projects: King's Valley I, King's Valley II and MSXScope" width="1200" height="630">
+  </section>
+
+  <section class="wrap projects" aria-label="Projects">
+    <article class="project">
+      <a class="project-media" href="kings-valley-2/">
+        <img src="https://wagenheimer.github.io/kings-valley-2/assets/msx_comparison.png" alt="King's Valley II remake shown with MSX2 and MSX1 graphics" width="1560" height="686" loading="lazy">
+      </a>
+      <div class="project-body">
+        <p class="kicker">Remake &middot; C# &middot; MonoGame</p>
+        <h2><a href="kings-valley-2/">King's Valley II</a></h2>
+        <p>The complete remake: 60 stages with native MSX1 and MSX2 graphics, the 20 Edit Contest challenges and a full level editor.</p>
+        <ul class="tags">
+          <li>Windows</li><li>Linux</li><li>macOS</li><li>Level editor</li>
+        </ul>
+        <p class="actions">
+          <a class="btn" href="kings-valley-2/">Visit the project</a>
+          <a class="link" href="https://github.com/wagenheimer/kings-valley-2">Source</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="project-media" href="kings-valley-1/">
+        <img src="https://wagenheimer.github.io/kings-valley-1/assets/blog-header.png" alt="King's Valley I reconstruction running in the player lab" width="1280" height="720" loading="lazy">
+      </a>
+      <div class="project-body">
+        <p class="kicker">Research preview &middot; C# &middot; MonoGame</p>
+        <h2><a href="kings-valley-1/">King's Valley I</a></h2>
+        <p>The 1985 original rebuilt from the cartridge: native extraction, a room viewer and a gameplay lab measured against the original code.</p>
+        <ul class="tags">
+          <li>Win</li><li>Linux</li><li>macOS</li><li>In progress</li>
+        </ul>
+        <p class="actions">
+          <a class="btn" href="kings-valley-1/">Visit the project</a>
+          <a class="link" href="https://github.com/wagenheimer/kings-valley-1">Source</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="project">
+      <a class="project-media" href="MsxAudio/">
+        <img src="https://wagenheimer.github.io/MsxAudio/assets/spectrum.png" alt="MSXScope showing the PSG and SCC channels of an extracted MSX song" width="1280" height="720" loading="lazy">
+      </a>
+      <div class="project-body">
+        <p class="kicker">Player and extractor &middot; .NET &middot; VGM</p>
+        <h2><a href="MsxAudio/">MSXScope</a></h2>
+        <p>Pull the soundtrack out of a cartridge, watch every PSG and SCC channel live, remix it and export WAV, MP3 or MIDI.</p>
+        <ul class="tags">
+          <li>Windows</li><li>Linux</li><li>macOS</li><li>.NET library</li>
+        </ul>
+        <p class="actions">
+          <a class="btn" href="MsxAudio/">Visit the project</a>
+          <a class="link" href="https://github.com/wagenheimer/MsxAudio">Source</a>
+        </p>
+      </div>
+    </article>
+  </section>
+
+  <section class="wrap section" id="about">
+    <h2>How these are built</h2>
+    <p>
+      Each project starts from the cartridge, not from a video or a description. The game logic is
+      compared against the original routines, the graphics and audio are extracted from an image you own,
+      and the results are recorded as evidence. No ROMs or extracted data are distributed.
+    </p>
+    <p class="muted">
+      Written up on <a href="https://wagenheimer.com/blog">wagenheimer.com/blog</a>, with the code on
+      <a href="https://github.com/wagenheimer">GitHub</a>.
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>MSX projects</strong> &middot; remakes, preservation and audio tools.</p>
+    <ul>
+      <li><a href="https://wagenheimer.com/blog">Blog</a></li>
+      <li><a href="https://github.com/wagenheimer">GitHub</a></li>
+      <li><a href="https://wagenheimer.com">wagenheimer.com</a></li>
+    </ul>
+    <p class="muted">King's Valley and its content belong to Konami. No ROMs or extracted data are distributed.</p>
+  </div>
+</footer>
+
+<script data-goatcounter="https://wagenheimer.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
