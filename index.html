@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MSX projects - King's Valley I, King's Valley II and MSXScope</title>
-<meta name="description" content="Three open-source MSX projects: the King's Valley I reconstruction, the King's Valley II remake and MSXScope, the music player that extracts soundtracks from cartridges.">
+<title>Cezar's MSX workshop - King's Valley I, II and MSXScope</title>
+<meta name="description" content="I learned to read on an MSX. These are my open-source love letters to it: King's Valley I and II rebuilt from the cartridge, and MSXScope, a player for its music.">
 <link rel="canonical" href="https://wagenheimer.github.io/">
 <meta name="theme-color" content="#0d1117">
-<meta name="author" content="wagenheimer">
+<meta name="author" content="Cezar Wagenheimer">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="MSX projects">
-<meta property="og:title" content="MSX projects - King's Valley I, King's Valley II and MSXScope">
+<meta property="og:title" content="Cezar's MSX workshop - King's Valley I, II and MSXScope">
 <meta property="og:description" content="Open-source remakes and tools built from the cartridge: King's Valley I, King's Valley II and MSXScope.">
 <meta property="og:url" content="https://wagenheimer.github.io/">
 <meta property="og:image" content="https://wagenheimer.github.io/assets/banner.png">
@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MSX projects: King's Valley I, King's Valley II and MSXScope">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="MSX projects - King's Valley I, King's Valley II and MSXScope">
+<meta name="twitter:title" content="Cezar's MSX workshop - King's Valley I, II and MSXScope">
 <meta name="twitter:description" content="Open-source remakes and tools built from the cartridge.">
 <meta name="twitter:image" content="https://wagenheimer.github.io/assets/banner.png">
 
@@ -81,10 +81,16 @@
 <main id="main">
   <section class="hero wrap">
     <p class="eyebrow">King's Valley I &middot; King's Valley II &middot; MSXScope</p>
-    <h1>Three projects, one obsession: the MSX</h1>
+    <h1>I learned to read on an MSX.</h1>
     <p class="lede">
-      Remakes and tools built by measuring the original hardware instead of guessing: the 1985 original,
-      its 1988 sequel and a player that pulls the soundtrack out of a cartridge.
+      My dad gave me a Hotbit when I was six and said it would be my future. I learned to read on it,
+      before school, and learned to program from the BASIC book in the box. Then King's Valley II
+      arrived, and I spent hours building my own pyramids in its editor.
+    </p>
+    <p class="lede">
+      Later the PC took the colours and the Konami music away (green phosphor and a PC speaker &mdash;
+      what a downgrade). Decades and a lot of shipped games later, I went back to the cartridges.
+      This is what came out, and the warm-up for an original game of my own in the same spirit.
     </p>
     <img class="hero-banner" src="assets/banner.png" alt="MSX projects: King's Valley I, King's Valley II and MSXScope" width="1200" height="630">
   </section>
@@ -97,7 +103,7 @@
       <div class="project-body">
         <p class="kicker">Remake &middot; C# &middot; MonoGame</p>
         <h2><a href="kings-valley-2/">King's Valley II</a></h2>
-        <p>The complete remake: 60 stages with native MSX1 and MSX2 graphics, the 20 Edit Contest challenges and a full level editor.</p>
+        <p>The one I played the most as a kid, now complete: all 60 stages in native MSX1 and MSX2 graphics, the 20 Edit Contest challenges and the level editor I used to lose whole afternoons in.</p>
         <ul class="tags">
           <li>Windows</li><li>Linux</li><li>macOS</li><li>Level editor</li>
         </ul>
@@ -115,7 +121,7 @@
       <div class="project-body">
         <p class="kicker">Research preview &middot; C# &middot; MonoGame</p>
         <h2><a href="kings-valley-1/">King's Valley I</a></h2>
-        <p>The 1985 original rebuilt from the cartridge: native extraction, a room viewer and a gameplay lab measured against the original code.</p>
+        <p>The 1985 cartridge that started it all, being rebuilt room by room. The pyramids, the mummies and their moods already work; the full campaign is still on the way.</p>
         <ul class="tags">
           <li>Win</li><li>Linux</li><li>macOS</li><li>In progress</li>
         </ul>
@@ -133,7 +139,7 @@
       <div class="project-body">
         <p class="kicker">Player and extractor &middot; .NET &middot; VGM</p>
         <h2><a href="MsxAudio/">MSXScope</a></h2>
-        <p>Pull the soundtrack out of a cartridge, watch every PSG and SCC channel live, remix it and export WAV, MP3 or MIDI.</p>
+        <p>Because I still listen to Konami MSX music today. It pulls the soundtrack out of a cartridge, shows every PSG and SCC voice live and exports WAV, MP3 or MIDI.</p>
         <ul class="tags">
           <li>Windows</li><li>Linux</li><li>macOS</li><li>.NET library</li>
         </ul>
@@ -146,11 +152,17 @@
   </section>
 
   <section class="wrap section" id="about">
-    <h2>How these are built</h2>
+    <h2>Played these in the 80s?</h2>
     <p>
-      Each project starts from the cartridge, not from a video or a description. The game logic is
-      compared against the original routines, the graphics and audio are extracted from an image you own,
-      and the results are recorded as evidence. No ROMs or extracted data are distributed.
+      Tell me what you remember: the stage that took you weeks, the Konami tune you still hum, the
+      cartridge you blew on before it would boot. I'd love to hear it in the
+      <a href="https://github.com/wagenheimer/kings-valley-2/discussions">King's Valley II discussions</a>.
+    </p>
+    <h3>How they are built</h3>
+    <p>
+      Everything starts from the cartridge, not from a video or a description. The game logic is checked
+      against the original routines, and the graphics and music are extracted on your machine from a
+      cartridge image you own. No ROMs or extracted data are distributed here.
     </p>
     <p class="muted">
       Written up on <a href="https://wagenheimer.com/blog">wagenheimer.com/blog</a>, with the code on
@@ -161,7 +173,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>MSX projects</strong> &middot; remakes, preservation and audio tools.</p>
+    <p><strong>Cezar's MSX workshop</strong> &middot; made with a lot of love by Cezar Wagenheimer.</p>
     <ul>
       <li><a href="https://wagenheimer.com/blog">Blog</a></li>
       <li><a href="https://github.com/wagenheimer">GitHub</a></li>
