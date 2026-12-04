@@ -6,11 +6,16 @@
 <title>Cezar's MSX workshop - King's Valley I, II and MSXScope</title>
 <meta name="description" content="I learned to read on an MSX. These are my open-source love letters to it: King's Valley I and II rebuilt from the cartridge, and MSXScope, a player for its music.">
 <link rel="canonical" href="https://msx.wagenheimer.com/">
-<meta name="theme-color" content="#0d1117">
+<link rel="alternate" hreflang="en" href="https://msx.wagenheimer.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://msx.wagenheimer.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://msx.wagenheimer.com/">
+<meta name="theme-color" content="#3c38b4">
 <meta name="author" content="Cezar Wagenheimer">
 
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="MSX projects">
+<meta property="og:site_name" content="Cezar's MSX workshop">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
 <meta property="og:title" content="Cezar's MSX workshop - King's Valley I, II and MSXScope">
 <meta property="og:description" content="Open-source remakes and tools built from the cartridge: King's Valley I, King's Valley II and MSXScope.">
 <meta property="og:url" content="https://msx.wagenheimer.com/">
@@ -24,15 +29,18 @@
 <meta name="twitter:image" content="https://msx.wagenheimer.com/assets/banner.png">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/barlow-condensed-800-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
-  "name": "MSX projects",
+  "name": "Cezar's MSX workshop",
   "url": "https://msx.wagenheimer.com/",
+  "inLanguage": "en",
   "description": "Open-source MSX projects: the King's Valley I reconstruction, the King's Valley II remake and MSXScope.",
+  "author": { "@type": "Person", "name": "Cezar Wagenheimer", "url": "https://wagenheimer.com" },
   "hasPart": [
     {
       "@type": "SoftwareApplication",
@@ -65,121 +73,115 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="./">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <span>MSX projects</span>
-    </a>
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a class="brand" href="./"><span class="brand-cart" aria-hidden="true"></span>Cezar's MSX workshop</a>
     <nav aria-label="Main">
-      <a href="https://wagenheimer.com/blog">Blog</a>
-      <a href="https://github.com/wagenheimer">GitHub</a>
+      <ul>
+        <li><a href="#shelf">Cartridges</a></li>
+        <li><a href="#memories">Memories</a></li>
+        <li><a href="https://wagenheimer.com/blog">Blog</a></li>
+        <li><a href="https://github.com/wagenheimer">GitHub</a></li>
+      </ul>
     </nav>
+    <div class="lang" aria-label="Language"><span aria-current="true" lang="en">EN</span><a href="pt/" hreflang="pt-BR" lang="pt-BR">PT</a></div>
   </div>
 </header>
 
 <main id="main">
-  <section class="hero wrap">
-    <p class="eyebrow">King's Valley I &middot; King's Valley II &middot; MSXScope</p>
-    <h1>I learned to read on an MSX.</h1>
-    <p class="lede">
-      My dad gave me a Hotbit when I was six and said it would be my future. I learned to read on it,
-      before school, and learned to program from the BASIC book in the box. Then King's Valley II
-      arrived, and I spent hours building my own pyramids in its editor.
-    </p>
-    <p class="lede">
-      Later the PC took the colours and the Konami music away (green phosphor and a PC speaker &mdash;
-      what a downgrade). Decades and a lot of shipped games later, I went back to the cartridges.
-      This is what came out, and the warm-up for an original game of my own in the same spirit.
-    </p>
-    <img class="hero-banner" src="assets/banner.png" alt="MSX projects: King's Valley I, King's Valley II and MSXScope" width="1200" height="630">
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="display">I learned to read on an MSX.</h1>
+      <p class="lede">
+        My dad gave me a Hotbit when I was six and said it would be my future. I learned to read on it,
+        before school, and learned to program from the BASIC book in the box. Then King's Valley II
+        arrived, and I spent hours building my own pyramids in its editor.
+      </p>
+    </div>
   </section>
 
-  <section class="wrap projects" aria-label="Projects">
-    <article class="project">
-      <a class="project-media" href="kings-valley-2/">
-        <img src="https://msx.wagenheimer.com/kings-valley-2/assets/msx_comparison.png" alt="King's Valley II remake shown with MSX2 and MSX1 graphics" width="1560" height="686" loading="lazy">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Remake &middot; C# &middot; MonoGame</p>
-        <h2><a href="kings-valley-2/">King's Valley II</a></h2>
-        <p>The one I played the most as a kid, now complete: all 60 stages in native MSX1 and MSX2 graphics, the 20 Edit Contest challenges and the level editor I used to lose whole afternoons in.</p>
-        <ul class="tags">
-          <li>Windows</li><li>Linux</li><li>macOS</li><li>Level editor</li>
-        </ul>
-        <p class="actions">
-          <a class="btn" href="kings-valley-2/">Visit the project</a>
-          <a class="link" href="https://github.com/wagenheimer/kings-valley-2">Source</a>
-        </p>
-      </div>
-    </article>
+  <section class="section section--flush" id="shelf" aria-labelledby="shelf-title">
+    <div class="wrap">
+      <h2 id="shelf-title" class="sr-only">The cartridges</h2>
+      <div class="shelf">
+        <article class="cart cart--kv2">
+          <div class="label">
+            <p class="label-row"><b>MSX2 &middot; MSX1</b><span>Konami 1988 &middot; 128 KiB</span></p>
+            <h3 class="label-title"><a href="kings-valley-2/">King's Valley II</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/kings-valley-2/assets/msx_comparison.png" alt="King's Valley II remake shown with MSX2 and MSX1 graphics" width="1560" height="686" loading="lazy"></div>
+            <p class="label-text">The one I played the most as a kid, now complete: all 60 stages, the 20 Edit Contest challenges and the editor I lost whole afternoons in.</p>
+            <p class="label-status">Complete &middot; Windows, Linux, macOS</p>
+            <p class="label-foot"><span>Play it</span><a class="src" href="https://github.com/wagenheimer/kings-valley-2">Source</a></p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="project-media" href="kings-valley-1/">
-        <img src="https://msx.wagenheimer.com/kings-valley-1/assets/blog-header.png" alt="King's Valley I reconstruction running in the player lab" width="1280" height="720" loading="lazy">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Research preview &middot; C# &middot; MonoGame</p>
-        <h2><a href="kings-valley-1/">King's Valley I</a></h2>
-        <p>The 1985 cartridge that started it all, being rebuilt room by room. The pyramids, the mummies and their moods already work; the full campaign is still on the way.</p>
-        <ul class="tags">
-          <li>Win</li><li>Linux</li><li>macOS</li><li>In progress</li>
-        </ul>
-        <p class="actions">
-          <a class="btn" href="kings-valley-1/">Visit the project</a>
-          <a class="link" href="https://github.com/wagenheimer/kings-valley-1">Source</a>
-        </p>
-      </div>
-    </article>
+        <article class="cart cart--kv1">
+          <div class="label">
+            <p class="label-row"><b>MSX1</b><span>Konami 1985 &middot; 16 KiB</span></p>
+            <h3 class="label-title"><a href="kings-valley-1/">King's Valley I</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/kings-valley-1/assets/blog-header.png" alt="King's Valley I reconstruction running in the player lab" width="1280" height="720" loading="lazy"></div>
+            <p class="label-text">The 1985 cartridge that started it all, rebuilt room by room. Pyramids, mummies and their moods already work.</p>
+            <p class="label-status">Research preview &middot; campaign in progress</p>
+            <p class="label-foot"><span>See how far it got</span><a class="src" href="https://github.com/wagenheimer/kings-valley-1">Source</a></p>
+          </div>
+        </article>
 
-    <article class="project">
-      <a class="project-media" href="MsxAudio/">
-        <img src="https://msx.wagenheimer.com/MsxAudio/assets/spectrum.png" alt="MSXScope showing the PSG and SCC channels of an extracted MSX song" width="1280" height="720" loading="lazy">
-      </a>
-      <div class="project-body">
-        <p class="kicker">Player and extractor &middot; .NET &middot; VGM</p>
-        <h2><a href="MsxAudio/">MSXScope</a></h2>
-        <p>Because I still listen to Konami MSX music today. It pulls the soundtrack out of a cartridge, shows every PSG and SCC voice live and exports WAV, MP3 or MIDI.</p>
-        <ul class="tags">
-          <li>Windows</li><li>Linux</li><li>macOS</li><li>.NET library</li>
-        </ul>
-        <p class="actions">
-          <a class="btn" href="MsxAudio/">Visit the project</a>
-          <a class="link" href="https://github.com/wagenheimer/MsxAudio">Source</a>
-        </p>
+        <article class="cart cart--scope">
+          <div class="label">
+            <p class="label-row"><b>PSG &middot; SCC</b><span>VGM &middot; .msxaudio</span></p>
+            <h3 class="label-title"><a href="MsxAudio/">MSXScope</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/MsxAudio/assets/spectrum.png" alt="MSXScope showing the PSG and SCC channels of an extracted MSX song" width="1280" height="720" loading="lazy"></div>
+            <p class="label-text">Because I still listen to Konami MSX music. It pulls the soundtrack out of a cartridge, shows every voice live and exports WAV, MP3 or MIDI.</p>
+            <p class="label-status">v1.3 &middot; also a .NET library</p>
+            <p class="label-foot"><span>Listen</span><a class="src" href="https://github.com/wagenheimer/MsxAudio">Source</a></p>
+          </div>
+        </article>
       </div>
-    </article>
+      <p class="lede soft after-shelf">
+        Later the PC took the colours and the Konami music away (green phosphor and a PC speaker &mdash;
+        what a downgrade). Decades and a lot of shipped games later, I went back to the cartridges.
+        These three came out of it, and they are the warm-up for an original game of my own in the same spirit.
+      </p>
+    </div>
   </section>
 
-  <section class="wrap section" id="about">
-    <h2>Played these in the 80s?</h2>
-    <p>
-      Tell me what you remember: the stage that took you weeks, the Konami tune you still hum, the
-      cartridge you blew on before it would boot. I'd love to hear it in the
-      <a href="https://github.com/wagenheimer/kings-valley-2/discussions">King's Valley II discussions</a>.
-    </p>
-    <h3>How they are built</h3>
-    <p>
-      Everything starts from the cartridge, not from a video or a description. The game logic is checked
-      against the original routines, and the graphics and music are extracted on your machine from a
-      cartridge image you own. No ROMs or extracted data are distributed here.
-    </p>
-    <p class="muted">
-      Written up on <a href="https://wagenheimer.com/blog">wagenheimer.com/blog</a>, with the code on
-      <a href="https://github.com/wagenheimer">GitHub</a>.
-    </p>
+  <section class="section" id="memories">
+    <div class="wrap memory">
+      <div class="note">
+        <h2 class="h2">Played these in the 80s?</h2>
+        <p>
+          Tell me what you remember: the stage that took you weeks, the Konami tune you still hum, the
+          cartridge you blew on before it would boot. I read every one.
+        </p>
+        <p class="actions"><a class="act" href="https://github.com/wagenheimer/kings-valley-2/discussions">Share a memory</a></p>
+      </div>
+      <div>
+        <h2 class="h2">How they are built</h2>
+        <p class="soft">
+          Everything starts from the cartridge, not from a video or a description. The game logic is checked
+          against the original routines, and the graphics and music are extracted on your machine from a
+          cartridge image you own. No ROMs or extracted data are distributed here.
+        </p>
+        <p class="soft">
+          The long versions are on <a href="https://wagenheimer.com/blog/i-learned-to-read-on-an-msx">the blog</a>,
+          with the code on <a href="https://github.com/wagenheimer">GitHub</a>.
+        </p>
+      </div>
+    </div>
   </section>
 </main>
 
-<footer class="site-footer">
+<footer class="foot">
   <div class="wrap">
-    <p><strong>Cezar's MSX workshop</strong> &middot; made with a lot of love by Cezar Wagenheimer.</p>
+    <p class="title">Cezar's MSX workshop</p>
+    <p class="soft">Made with a lot of love by Cezar Wagenheimer.</p>
     <ul>
       <li><a href="https://wagenheimer.com/blog">Blog</a></li>
       <li><a href="https://github.com/wagenheimer">GitHub</a></li>
       <li><a href="https://wagenheimer.com">wagenheimer.com</a></li>
+      <li><a href="pt/" hreflang="pt-BR">Em português</a></li>
     </ul>
-    <p class="muted">King's Valley and its content belong to Konami. No ROMs or extracted data are distributed.</p>
+    <p class="legal">King's Valley and its content belong to Konami. No ROMs or extracted data are distributed.</p>
   </div>
 </footer>
 

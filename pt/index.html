@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A oficina MSX do Cezar - King's Valley I, II e MSXScope</title>
+<meta name="description" content="Aprendi a ler num MSX. Estas são minhas cartas de amor em código aberto: King's Valley I e II refeitos a partir do cartucho, e o MSXScope, um player para a música dele.">
+<link rel="canonical" href="https://msx.wagenheimer.com/pt/">
+<link rel="alternate" hreflang="en" href="https://msx.wagenheimer.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://msx.wagenheimer.com/pt/">
+<link rel="alternate" hreflang="x-default" href="https://msx.wagenheimer.com/">
+<meta name="theme-color" content="#3c38b4">
+<meta name="author" content="Cezar Wagenheimer">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cezar's MSX workshop">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="A oficina MSX do Cezar - King's Valley I, II e MSXScope">
+<meta property="og:description" content="Remakes e ferramentas de código aberto feitos a partir do cartucho: King's Valley I, King's Valley II e MSXScope.">
+<meta property="og:url" content="https://msx.wagenheimer.com/pt/">
+<meta property="og:image" content="https://msx.wagenheimer.com/assets/banner.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Projetos de MSX: King's Valley I, King's Valley II e MSXScope">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="A oficina MSX do Cezar">
+<meta name="twitter:description" content="Remakes e ferramentas de código aberto feitos a partir do cartucho.">
+<meta name="twitter:image" content="https://msx.wagenheimer.com/assets/banner.png">
+
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../assets/fonts/barlow-condensed-800-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Cezar's MSX workshop",
+  "url": "https://msx.wagenheimer.com/pt/",
+  "inLanguage": "pt-BR",
+  "description": "Projetos de MSX de código aberto: a reconstrução de King's Valley I, o remake de King's Valley II e o MSXScope.",
+  "author": {
+    "@type": "Person",
+    "name": "Cezar Wagenheimer",
+    "url": "https://wagenheimer.com"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "King's Valley II remake",
+      "url": "https://msx.wagenheimer.com/kings-valley-2/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "King's Valley I reconstruction",
+      "url": "https://msx.wagenheimer.com/kings-valley-1/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "MSXScope",
+      "url": "https://msx.wagenheimer.com/MsxAudio/",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Windows, Linux, macOS",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Pular para o conteúdo</a>
+
+<header class="bar">
+  <div class="wrap bar-inner">
+    <a class="brand" href="./"><span class="brand-cart" aria-hidden="true"></span>A oficina MSX do Cezar</a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#shelf">Cartuchos</a></li>
+        <li><a href="#memories">Memórias</a></li>
+        <li><a href="https://wagenheimer.com/pt/blog">Blog</a></li>
+        <li><a href="https://github.com/wagenheimer">GitHub</a></li>
+      </ul>
+    </nav>
+    <div class="lang" aria-label="Idioma"><a href="../" hreflang="en" lang="en">EN</a><span aria-current="true" lang="pt-BR">PT</span></div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <h1 class="display">Aprendi a ler num MSX.</h1>
+      <p class="lede">
+        Meu pai me deu um Hotbit quando eu tinha seis anos e disse que aquilo seria o meu futuro. Aprendi a
+        ler nele, antes da escola, e aprendi a programar com o livro de BASIC que vinha na caixa. Depois
+        chegou o King's Valley II, e passei horas construindo minhas próprias pirâmides no editor dele.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--flush" id="shelf" aria-labelledby="shelf-title">
+    <div class="wrap">
+      <h2 id="shelf-title" class="sr-only">Os cartuchos</h2>
+      <div class="shelf">
+        <article class="cart cart--kv2">
+          <div class="label">
+            <p class="label-row"><b>MSX2 &middot; MSX1</b><span>Konami 1988 &middot; 128 KiB</span></p>
+            <h3 class="label-title"><a href="../kings-valley-2/pt/">King's Valley II</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/kings-valley-2/assets/msx_comparison.png" alt="O remake de King's Valley II com gráficos de MSX2 e de MSX1" width="1560" height="686" loading="lazy"></div>
+            <p class="label-text">O que eu mais joguei quando criança, agora completo: as 60 fases, os 20 desafios do Edit Contest e o editor em que eu perdia tardes inteiras.</p>
+            <p class="label-status">Completo &middot; Windows, Linux, macOS</p>
+            <p class="label-foot"><span>Jogar</span><a class="src" href="https://github.com/wagenheimer/kings-valley-2">Código</a></p>
+          </div>
+        </article>
+
+        <article class="cart cart--kv1">
+          <div class="label">
+            <p class="label-row"><b>MSX1</b><span>Konami 1985 &middot; 16 KiB</span></p>
+            <h3 class="label-title"><a href="../kings-valley-1/pt/">King's Valley I</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/kings-valley-1/assets/blog-header.png" alt="A reconstrução de King's Valley I rodando no laboratório de jogo" width="1280" height="720" loading="lazy"></div>
+            <p class="label-text">O cartucho de 1985 que começou tudo, reconstruído sala por sala. Pirâmides, múmias e o humor delas já funcionam.</p>
+            <p class="label-status">Prévia de pesquisa &middot; campanha em andamento</p>
+            <p class="label-foot"><span>Ver até onde chegou</span><a class="src" href="https://github.com/wagenheimer/kings-valley-1">Código</a></p>
+          </div>
+        </article>
+
+        <article class="cart cart--scope">
+          <div class="label">
+            <p class="label-row"><b>PSG &middot; SCC</b><span>VGM &middot; .msxaudio</span></p>
+            <h3 class="label-title"><a href="../MsxAudio/pt/">MSXScope</a></h3>
+            <div class="label-art"><img src="https://msx.wagenheimer.com/MsxAudio/assets/spectrum.png" alt="MSXScope mostrando os canais PSG e SCC de uma música de MSX extraída" width="1280" height="720" loading="lazy"></div>
+            <p class="label-text">Porque eu ainda escuto música de MSX da Konami. Ele tira a trilha de dentro do cartucho, mostra cada voz ao vivo e exporta WAV, MP3 ou MIDI.</p>
+            <p class="label-status">v1.3 &middot; também uma biblioteca .NET</p>
+            <p class="label-foot"><span>Ouvir</span><a class="src" href="https://github.com/wagenheimer/MsxAudio">Código</a></p>
+          </div>
+        </article>
+      </div>
+      <p class="lede soft after-shelf">
+        Mais tarde o PC levou embora as cores e a música da Konami (fósforo verde e PC speaker &mdash; que
+        rebaixamento). Décadas e muitos jogos lançados depois, voltei aos cartuchos. Saíram estes três, e
+        eles são o aquecimento para um jogo original meu, no mesmo espírito.
+      </p>
+    </div>
+  </section>
+
+  <section class="section" id="memories">
+    <div class="wrap memory">
+      <div class="note">
+        <h2 class="h2">Jogou isso nos anos 80?</h2>
+        <p>
+          Me conta do que você lembra: a fase que levou semanas, a música da Konami que você ainda cantarola,
+          o cartucho em que você assoprava antes de ligar. Eu leio todas.
+        </p>
+        <p class="actions"><a class="act" href="https://github.com/wagenheimer/kings-valley-2/discussions">Contar uma memória</a></p>
+      </div>
+      <div>
+        <h2 class="h2">Como eles são feitos</h2>
+        <p class="soft">
+          Tudo começa pelo cartucho, não por um vídeo ou uma descrição. A lógica do jogo é conferida com as
+          rotinas originais, e os gráficos e a música são extraídos na sua máquina, a partir de uma imagem de
+          cartucho que você possui. Nenhuma ROM ou dado extraído é distribuído aqui.
+        </p>
+        <p class="soft">
+          As versões longas estão <a href="https://wagenheimer.com/pt/blog/i-learned-to-read-on-an-msx">no blog</a>,
+          e o código no <a href="https://github.com/wagenheimer">GitHub</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="title">A oficina MSX do Cezar</p>
+    <p class="soft">Feito com muito amor por Cezar Wagenheimer.</p>
+    <ul>
+      <li><a href="https://wagenheimer.com/pt/blog">Blog</a></li>
+      <li><a href="https://github.com/wagenheimer">GitHub</a></li>
+      <li><a href="https://wagenheimer.com/pt">wagenheimer.com</a></li>
+      <li><a href="../" hreflang="en">In English</a></li>
+    </ul>
+    <p class="legal">King's Valley e seu conteúdo pertencem à Konami. Nenhuma ROM ou dado extraído é distribuído.</p>
+  </div>
+</footer>
+
+<script data-goatcounter="https://wagenheimer.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>

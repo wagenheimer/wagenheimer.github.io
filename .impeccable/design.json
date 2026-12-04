@@ -1,0 +1,570 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-04T18:42:55+00:00",
+  "title": "Design System: Cezar's MSX workshop",
+  "extensions": {
+    "colorMeta": {
+      "screen-blue": {
+        "role": "primary",
+        "displayName": "SCREEN 0 Blue",
+        "canonical": "#5955e0",
+        "tonalRamp": [
+          "#161538",
+          "#282665",
+          "#3a3792",
+          "#4c48be",
+          "#7a77e6",
+          "#a4a2ee",
+          "#cdccf6",
+          "#eeeefc"
+        ]
+      },
+      "action-red": {
+        "role": "primary",
+        "displayName": "TMS Dark Red",
+        "canonical": "#b4554a",
+        "tonalRamp": [
+          "#2d1512",
+          "#512621",
+          "#753730",
+          "#99483f",
+          "#c3776e",
+          "#d6a29b",
+          "#e8ccc9",
+          "#f8eeed"
+        ]
+      },
+      "action-red-deep": {
+        "role": "primary",
+        "displayName": "Pressed Red",
+        "canonical": "#94443b",
+        "tonalRamp": [
+          "#25110f",
+          "#431f1b",
+          "#602c26",
+          "#7e3a32",
+          "#a96962",
+          "#c49893",
+          "#dfc7c4",
+          "#f4eceb"
+        ]
+      },
+      "band-yellow": {
+        "role": "secondary",
+        "displayName": "Label Yellow",
+        "canonical": "#e6ce80",
+        "tonalRamp": [
+          "#3a3420",
+          "#675d3a",
+          "#968653",
+          "#c4af6d",
+          "#ebd899",
+          "#f1e4b9",
+          "#f8f0d9",
+          "#fcfaf2"
+        ]
+      },
+      "band-green": {
+        "role": "secondary",
+        "displayName": "Phosphor Green",
+        "canonical": "#3fbf5a",
+        "tonalRamp": [
+          "#103016",
+          "#1c5628",
+          "#297c3a",
+          "#36a24c",
+          "#65cc7b",
+          "#95dca4",
+          "#c5ecce",
+          "#ecf9ee"
+        ]
+      },
+      "band-cyan": {
+        "role": "secondary",
+        "displayName": "SCC Cyan",
+        "canonical": "#42ebf5",
+        "tonalRamp": [
+          "#103b3d",
+          "#1e6a6e",
+          "#2b999f",
+          "#38c8d0",
+          "#68eff7",
+          "#97f4fa",
+          "#c6f9fc",
+          "#ecfdfe"
+        ]
+      },
+      "focus-yellow": {
+        "role": "tertiary",
+        "displayName": "Cursor Yellow",
+        "canonical": "#ffe55c",
+        "tonalRamp": [
+          "#403917",
+          "#736729",
+          "#a6953c",
+          "#d9c34e",
+          "#ffea7d",
+          "#fff1a5",
+          "#fff7ce",
+          "#fffcef"
+        ]
+      },
+      "screen-deep": {
+        "role": "neutral",
+        "displayName": "Border Blue",
+        "canonical": "#3c38b4",
+        "tonalRamp": [
+          "#0f0e2d",
+          "#1b1951",
+          "#272475",
+          "#333099",
+          "#6360c3",
+          "#9492d6",
+          "#c4c3e8",
+          "#ecebf8"
+        ]
+      },
+      "screen-line": {
+        "role": "neutral",
+        "displayName": "Hairline Blue",
+        "canonical": "#8f8cf2",
+        "tonalRamp": [
+          "#24233c",
+          "#403f6d",
+          "#5d5b9d",
+          "#7a77ce",
+          "#a5a3f5",
+          "#c1c0f8",
+          "#dddcfb",
+          "#f4f4fe"
+        ]
+      },
+      "on-screen": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#404040",
+          "#737373",
+          "#a6a6a6",
+          "#d9d9d9",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff",
+          "#ffffff"
+        ]
+      },
+      "on-screen-soft": {
+        "role": "neutral",
+        "displayName": "Pale Lavender",
+        "canonical": "#f3f2ff",
+        "tonalRamp": [
+          "#3d3c40",
+          "#6d6d73",
+          "#9e9da6",
+          "#cfced9",
+          "#f5f5ff",
+          "#f8f8ff",
+          "#fbfbff",
+          "#fefeff"
+        ]
+      },
+      "plastic": {
+        "role": "neutral",
+        "displayName": "Charcoal Plastic",
+        "canonical": "#24242a",
+        "tonalRamp": [
+          "#09090a",
+          "#101013",
+          "#17171b",
+          "#1f1f24",
+          "#505055",
+          "#87878a",
+          "#bdbdbf",
+          "#e9e9ea"
+        ]
+      },
+      "plastic-rib": {
+        "role": "neutral",
+        "displayName": "Rib",
+        "canonical": "#34343c",
+        "tonalRamp": [
+          "#0d0d0f",
+          "#17171b",
+          "#222227",
+          "#2c2c33",
+          "#5d5d63",
+          "#8f8f94",
+          "#c2c2c4",
+          "#ebebec"
+        ]
+      },
+      "label-stock": {
+        "role": "neutral",
+        "displayName": "Label Stock",
+        "canonical": "#f6f5f0",
+        "tonalRamp": [
+          "#3e3d3c",
+          "#6f6e6c",
+          "#a09f9c",
+          "#d1d0cc",
+          "#f8f7f3",
+          "#fafaf7",
+          "#fcfcfa",
+          "#fefefe"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#15151b",
+        "tonalRamp": [
+          "#050507",
+          "#09090c",
+          "#0e0e12",
+          "#121217",
+          "#444449",
+          "#7e7e82",
+          "#b9b9bb",
+          "#e8e8e8"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#4a4a57",
+        "tonalRamp": [
+          "#121216",
+          "#212127",
+          "#303039",
+          "#3f3f4a",
+          "#6e6e79",
+          "#9b9ba3",
+          "#c9c9cd",
+          "#ededee"
+        ]
+      },
+      "label-rule": {
+        "role": "neutral",
+        "displayName": "Label Rule",
+        "canonical": "#c9c8c0",
+        "tonalRamp": [
+          "#323230",
+          "#5a5a56",
+          "#83827d",
+          "#abaaa3",
+          "#d4d3cd",
+          "#e1e1dc",
+          "#efeeec",
+          "#fafaf9"
+        ]
+      },
+      "slot-mouth": {
+        "role": "neutral",
+        "displayName": "Slot Mouth",
+        "canonical": "#17154f",
+        "tonalRamp": [
+          "#060514",
+          "#0a0924",
+          "#0f0e33",
+          "#141243",
+          "#454472",
+          "#7f7e9e",
+          "#b9b9ca",
+          "#e8e8ed"
+        ]
+      },
+      "frame-black": {
+        "role": "neutral",
+        "displayName": "Frame Black",
+        "canonical": "#000000",
+        "tonalRamp": [
+          "#000000",
+          "#000000",
+          "#000000",
+          "#000000",
+          "#333333",
+          "#737373",
+          "#b2b2b2",
+          "#e6e6e6"
+        ]
+      },
+      "code-night": {
+        "role": "neutral",
+        "displayName": "Code Night",
+        "canonical": "#0e0f3d",
+        "tonalRamp": [
+          "#04040f",
+          "#06071b",
+          "#090a28",
+          "#0c0d34",
+          "#3e3f64",
+          "#7a7b94",
+          "#b7b7c5",
+          "#e7e7ec"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hub personal H1, 404 line; hero label title on project pages."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s, shelf label titles, ledger numbers."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "H3, spec terms, FAQ questions."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text, 62 to 70ch."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Opening paragraph of a page."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Primary red button text."
+      },
+      "label-caps": {
+        "displayName": "Label Caps",
+        "purpose": "Status lines, subtitles, nav links, quiet links."
+      },
+      "pixel": {
+        "displayName": "Pixel Fine Print",
+        "purpose": "Catalog data only: label rows, step counters, language switch, file details."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Inline code and pre blocks."
+      }
+    },
+    "shadows": [
+      {
+        "name": "cartridge",
+        "value": "0 1px 0 #44444e inset, 0 22px 40px -22px rgba(0,0,0,.75)",
+        "purpose": "Resting cartridge."
+      },
+      {
+        "name": "cartridge-pulled",
+        "value": "0 1px 0 #44444e inset, 0 40px 50px -24px rgba(0,0,0,.85)",
+        "purpose": "Shelf cartridge on hover or focus-within."
+      },
+      {
+        "name": "label-sheet",
+        "value": "0 22px 40px -24px rgba(0,0,0,.7)",
+        "purpose": "The note."
+      },
+      {
+        "name": "screen",
+        "value": "0 20px 36px -22px rgba(0,0,0,.8)",
+        "purpose": "Framed screenshots."
+      },
+      {
+        "name": "tile",
+        "value": "0 16px 28px -18px rgba(0,0,0,.8)",
+        "purpose": "Download tiles."
+      },
+      {
+        "name": "ledge",
+        "value": "0 18px 30px -18px rgba(0,0,0,.6)",
+        "purpose": "Stacked-shelf ledge (base rule)."
+      },
+      {
+        "name": "slot",
+        "value": "0 -10px 24px -14px rgba(0,0,0,.55), 0 24px 30px -20px rgba(0,0,0,.6)",
+        "purpose": "Hub shelf slot at 901px and up."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "House ease for every lift and toggle."
+      },
+      {
+        "name": "button-lift",
+        "value": "background .25s, transform .25s; translateY(-2px)",
+        "purpose": "Primary action hover."
+      },
+      {
+        "name": "cartridge-pull",
+        "value": "transform .45s, box-shadow .45s; translateY(-72px) seated (>=901px), -18px stacked",
+        "purpose": "Shelf cartridge rises half out of its slot."
+      },
+      {
+        "name": "tile-lift",
+        "value": "transform .35s; translateY(-4px)",
+        "purpose": "Download tile hover."
+      },
+      {
+        "name": "faq-toggle",
+        "value": "transform .3s",
+        "purpose": "Plus rotates to minus."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Disables lifts, transitions and smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "900px"
+      },
+      {
+        "name": "screens-single",
+        "value": "700px"
+      },
+      {
+        "name": "phone",
+        "value": "560px",
+        "purpose": "Top bar becomes brand + EN/PT row over a scrolling nav row."
+      }
+    ],
+    "sharedStylesheet": {
+      "source": "styles.css",
+      "copies": [
+        "kings-valley-2/site/styles.css",
+        "kings-valley-1/site/styles.css",
+        "MsxAudio/site/styles.css"
+      ],
+      "rule": "Copy verbatim to all three project sites on every change."
+    }
+  },
+  "components": [
+    {
+      "name": "Hero Action Band",
+      "kind": "button",
+      "refersTo": "label-foot-hero",
+      "description": "On project heroes the primary action is the label's red foot band: download left, source right.",
+      "html": "<div class=\"ds-blue\"><div class=\"ds-label\"><p class=\"ds-band\"><a class=\"ds-get\" href=\"#\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M10 2v11m0 0-4.5-4.5M10 13l4.5-4.5M3 17h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\"/></svg>Download for desktop</a><a class=\"ds-src\" href=\"#\">Read the source</a></p></div></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem}.ds-label{background:var(--label);border-top:14px solid var(--yellow);padding-top:1rem;max-width:640px}.ds-band{margin:0;display:flex;flex-wrap:wrap;justify-content:space-between;background:var(--red)}.ds-band a{color:#fff;text-decoration:none;display:inline-flex;align-items:center;gap:.6rem;padding:.95rem 1.5rem;transition:background .25s var(--ease)}.ds-get{flex:1;font:800 italic 1.5rem/1 var(--display);text-transform:uppercase;letter-spacing:.02em}.ds-get svg{width:1em;height:1em}.ds-src{font:600 .95rem/1 var(--display);letter-spacing:.06em;text-decoration:underline!important;text-underline-offset:.3em}.ds-band a:hover{background:var(--red-deep)}.ds-band a:focus-visible{outline:3px solid var(--focus);outline-offset:-3px}"
+    },
+    {
+      "name": "Primary Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Red action off a cartridge: share a memory, 404 return. No shadow.",
+      "html": "<div class=\"ds-blue\"><a class=\"ds-act\" href=\"#\"><svg viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"M10 2v11m0 0-4.5-4.5M10 13l4.5-4.5M3 17h14\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.4\" stroke-linecap=\"square\"/></svg>Download for desktop</a></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem;}.ds-act{display:inline-flex;align-items:center;gap:.6rem;background:var(--red);color:#fff;text-decoration:none;font:800 italic 1.35rem/1 var(--display);letter-spacing:.02em;text-transform:uppercase;padding:.85rem 1.4rem .8rem;transition:background .25s var(--ease),transform .25s var(--ease);}.ds-act svg{width:1.05em;height:1.05em}.ds-act:hover{background:var(--red-deep);transform:translateY(-2px)}.ds-act:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Quiet Link",
+      "kind": "button",
+      "refersTo": "button-quiet",
+      "description": "Secondary action beside the red one; underlined caps, no box.",
+      "html": "<div class=\"ds-blue\"><a class=\"ds-quiet\" href=\"#\">Read the source</a></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem;color:#fff}.ds-quiet{color:inherit;font:600 1.15rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;padding:.85rem .2rem}.ds-quiet:hover{text-decoration-thickness:2px}.ds-quiet:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Cartridge",
+      "kind": "card",
+      "refersTo": "cartridge",
+      "description": "Signature carrier: ribbed plastic body, label stock, project band, pixel catalog row, printed status, red foot band.",
+      "html": "<div class=\"ds-blue\"><article class=\"ds-cart\"><div class=\"ds-label\"><p class=\"ds-row\"><b>MSX2 &middot; MSX1</b><span>Konami 1988 &middot; 128 KiB</span></p><h3 class=\"ds-title\"><a href=\"#\">King's Valley II</a></h3><div class=\"ds-art\"></div><p class=\"ds-text\">All 60 stages, the 20 Edit Contest challenges and the editor.</p><p class=\"ds-status\">Complete &middot; Windows, Linux, macOS</p><p class=\"ds-foot\"><span>Play it</span><span class=\"ds-src\">Source</span></p></div></article></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2.5rem 2rem;font-family:var(--body)}.ds-cart{--band:var(--yellow);max-width:340px;position:relative;color:var(--ink);background:repeating-linear-gradient(90deg,var(--plastic-rib) 0 3px,transparent 3px 11px) top/100% 30px no-repeat,var(--plastic);padding:30px 1rem 1rem;box-shadow:0 1px 0 #44444e inset,0 22px 40px -22px rgba(0,0,0,.75);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}.ds-cart::before{content:\"\";position:absolute;top:0;left:50%;width:22%;height:8px;translate:-50% 0;background:var(--screen-deep)}.ds-cart:hover,.ds-cart:focus-within{transform:translateY(-18px);box-shadow:0 1px 0 #44444e inset,0 40px 50px -24px rgba(0,0,0,.85)}.ds-label{background:var(--label);border-top:14px solid var(--band)}.ds-row{display:flex;justify-content:space-between;gap:1rem;margin:0;font:400 .72rem/1.3 var(--pixel);color:var(--ink-soft);padding:.55rem 1rem .5rem;border-bottom:1px solid var(--rule)}.ds-row b{font-weight:400;color:var(--ink)}.ds-title{margin:0;font:800 italic 2.2rem/.95 var(--display);padding:.8rem 1rem .2rem}.ds-title a{color:inherit;text-decoration:none}.ds-title a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.ds-art{margin:.6rem 1rem;background:#000;padding:6px;aspect-ratio:16/9;background-clip:content-box;box-shadow:inset 0 0 0 6px #000;background-color:#5955e0}.ds-text{margin:0;padding:0 1rem;font-size:1rem;line-height:1.55}.ds-status{margin:.4rem 1rem 0;padding:.55rem 0;border-top:1px solid var(--rule);font:600 1rem/1.3 var(--display);text-transform:uppercase;letter-spacing:.05em}.ds-status::before{content:\"> \";font-family:var(--pixel);font-size:.8em;color:var(--ink-soft)}.ds-foot{display:flex;justify-content:space-between;margin:.4rem 0 0;background:var(--red);color:#fff;padding:.7rem 1rem;font:800 italic 1.2rem/1 var(--display);text-transform:uppercase}.ds-src{font:600 .95rem/1 var(--display);letter-spacing:.06em;text-decoration:underline}"
+    },
+    {
+      "name": "Note",
+      "kind": "card",
+      "refersTo": "note",
+      "description": "The personal letter on label stock, band on top, signed.",
+      "html": "<div class=\"ds-blue\"><div class=\"ds-note\"><h2>Why I rebuilt it</h2><p>This is the game I played the most as a kid, and its editor is where I built my first pyramids.</p><p class=\"ds-sign\">Cezar</p></div></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem;font-family:var(--body)}.ds-note{background:var(--label);color:var(--ink);padding:2rem;border-top:14px solid var(--yellow);max-width:52rem;box-shadow:0 22px 40px -24px rgba(0,0,0,.7)}.ds-note h2{margin:0 0 1rem;font:800 italic 2.6rem/.98 var(--display)}.ds-note p{font-size:1.15rem;line-height:1.6;margin:0 0 1rem}.ds-sign{font:800 italic 1.35rem/1 var(--display)!important;margin-top:1.2rem!important}"
+    },
+    {
+      "name": "Download Tile",
+      "kind": "card",
+      "refersTo": "download-tile",
+      "description": "Small label sheet per platform with the red action band.",
+      "html": "<div class=\"ds-blue\"><a class=\"ds-dl\" href=\"#\"><b>Windows</b><span>x64 &middot; arm64 &middot; .zip</span></a></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem}.ds-dl{display:block;max-width:240px;text-decoration:none;background:var(--label);color:var(--ink);border-top:10px solid var(--red);padding:.9rem 1rem 1rem;box-shadow:0 16px 28px -18px rgba(0,0,0,.8);transition:transform .35s var(--ease)}.ds-dl:hover{transform:translateY(-4px)}.ds-dl:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.ds-dl b{display:block;font:800 italic 1.8rem/1 var(--display)}.ds-dl span{font:400 .72rem/1.4 var(--pixel);color:var(--ink-soft)}"
+    },
+    {
+      "name": "Top Bar",
+      "kind": "nav",
+      "refersTo": "top-bar",
+      "description": "Border-blue bar: cartridge glyph brand, caps nav, pixel language switch.",
+      "html": "<header class=\"ds-bar\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-glyph\" aria-hidden=\"true\"></span>Cezar's MSX workshop</a><nav><a href=\"#\">Cartridges</a><a href=\"#\">Memories</a><a href=\"#\">Blog</a></nav><div class=\"ds-lang\"><span aria-current=\"true\">EN</span><a href=\"#\">PT</a></div></header>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-bar{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;min-height:3.5rem;padding:.4rem 1.25rem;background:var(--screen-deep);border-bottom:1px solid var(--screen-line);color:#fff}.ds-brand{display:inline-flex;align-items:center;gap:.65rem;color:#fff;text-decoration:none;font:800 italic 1.35rem/1 var(--display)}.ds-glyph{width:26px;height:18px;background:var(--plastic);border-top:4px solid var(--plastic-rib);box-shadow:inset 0 0 0 1px #000;position:relative}.ds-glyph::after{content:\"\";position:absolute;inset:3px 4px 3px;background:var(--label);border-top:3px solid var(--yellow)}.ds-bar nav{margin-left:auto;display:flex;gap:1.25rem}.ds-bar nav a{color:var(--on-screen-soft);text-decoration:none;font:600 1.02rem/1 var(--display);text-transform:uppercase;letter-spacing:.06em}.ds-bar nav a:hover{color:#fff;text-decoration:underline}.ds-bar a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}.ds-lang{display:flex;border:1px solid var(--screen-line)}.ds-lang a,.ds-lang span{font:400 .72rem/1 var(--pixel);padding:.45rem .55rem;text-decoration:none;color:var(--on-screen-soft)}.ds-lang [aria-current]{background:#fff;color:var(--screen-deep)}.ds-lang a:hover{color:#fff;background:var(--screen)}"
+    },
+    {
+      "name": "Spec Rows",
+      "kind": "custom",
+      "refersTo": "spec",
+      "description": "Booklet definition list ruled in hairline blue.",
+      "html": "<div class=\"ds-blue\"><dl class=\"ds-spec\"><div><dt>Level editor</dt><dd>Paint terrain, place tools and enemies, and save portable <code>.kv2level</code> files.</dd></div><div><dt>Save states</dt><dd><strong>Three slots</strong> with viewport thumbnails.</dd></div></dl></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem;color:#fff;font:400 1.125rem/1.65 var(--body)}.ds-spec{margin:0;border-top:1px solid var(--screen-line)}.ds-spec>div{display:grid;grid-template-columns:minmax(10rem,17rem) 1fr;gap:.4rem 2rem;padding:1.05rem 0;border-bottom:1px solid var(--screen-line)}.ds-spec dt{font:600 1.3rem/1.2 var(--display)}.ds-spec dd{margin:0;color:var(--on-screen-soft)}.ds-spec dd strong,.ds-spec dd code{color:#fff}"
+    },
+    {
+      "name": "Framed Screen",
+      "kind": "custom",
+      "refersTo": "screen-frame",
+      "description": "Screenshots inside an 8px black MSX border frame with a soft caption.",
+      "html": "<div class=\"ds-blue\"><figure class=\"ds-screen\"><div class=\"ds-shot\"></div><figcaption>The same stage drawn with MSX2 SCREEN 5 and MSX1 SCREEN 2 artwork.</figcaption></figure></div>",
+      "css": "@import url(\"https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:ital,wght@0,600;1,800&family=Silkscreen&display=swap\");:host{--screen:#5955e0;--screen-deep:#3c38b4;--screen-line:#8f8cf2;--on-screen:#fff;--on-screen-soft:#f3f2ff;--plastic:#24242a;--plastic-rib:#34343c;--label:#f6f5f0;--ink:#15151b;--ink-soft:#4a4a57;--rule:#c9c8c0;--red:#b4554a;--red-deep:#94443b;--yellow:#e6ce80;--green:#3fbf5a;--cyan:#42ebf5;--focus:#ffe55c;--display:\"Barlow Condensed\",\"Arial Narrow\",sans-serif;--body:\"Barlow\",system-ui,sans-serif;--pixel:\"Silkscreen\",\"Barlow Condensed\",monospace;--ease:cubic-bezier(.16,1,.3,1);}.ds-blue{background:var(--screen);padding:2rem;font-family:var(--body)}.ds-screen{margin:0;max-width:420px;background:#000;padding:8px;box-shadow:0 20px 36px -22px rgba(0,0,0,.8)}.ds-shot{aspect-ratio:16/9;background:repeating-linear-gradient(0deg,#5955e0 0 8px,#3c38b4 8px 16px)}.ds-screen figcaption{color:var(--on-screen-soft);font-size:.92rem;line-height:1.45;padding:.6rem .15rem .1rem}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Cartridge on SCREEN 0",
+    "overview": "**Creative North Star: \"The Cartridge on SCREEN 0\"**\n\nEach project is a cartridge, and each page is that cartridge's label and booklet, laid on the TMS9918 SCREEN 0 blue (colour 4, light blue) the audience learned to read on. The ground is drenched in that blue from edge to edge; the objects on it are charcoal ribbed-plastic cartridges carrying white label stock, a coloured band across the top of each label, and a TMS dark-red action band at the foot. On the hub they stand seated in a slot and rise out of it when pointed at. Everything that is not a cartridge (spec rows, ledgers, FAQ, steps) is printed straight onto the blue as booklet pages, ruled with one-pixel hairlines.\n\nThe register is warm and personal, not a spec sheet: big condensed heavy-italic display lines carry Cezar's voice, a plain humanist body does the reading, and a tiny pixel face appears only where a real cartridge label would print catalog data (machine, year, size, step numbers, the language switch). Corners are square everywhere. Screenshots always sit inside a thick black MSX border frame, so the pixel art reads as a screen rather than as decoration.\n\nThis world replaced an earlier dark, GitHub-like look; nothing from that system carries over.",
+    "keyCharacteristics": [
+      "Drenched SCREEN 0 blue ground (TMS9918 colour 4); deeper border-blue for the top bar, footer and the shelf slot.",
+      "Cartridges: charcoal plastic with a ribbed top edge and a notch, white label stock inside.",
+      "One coloured band per project (yellow King's Valley II, green King's Valley I, cyan MSXScope); TMS dark red is the action band, on the hub shelf and on every project hero.",
+      "Square corners, one-pixel hairline rules, soft deep drop shadows only under physical objects.",
+      "Condensed heavy italic for display, plain Barlow body, Silkscreen pixel caps only for catalog data.",
+      "Screenshots framed in black at 8px, pixel art rendered `pixelated`."
+    ],
+    "rules": [
+      {
+        "name": "The One Red Rule",
+        "body": "Red marks the thing you do next: the download, the play band, the share-a-memory button. It is never a heading colour, an accent or a status.",
+        "section": "colors"
+      },
+      {
+        "name": "The Band Identifies Rule",
+        "body": "A project's band colour says which cartridge you are holding; it is not an action colour and never carries text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Fine Print Rule",
+        "body": "Silkscreen prints catalog data only: machine, year, format, sizes, counters. It never sets a sentence, a heading or a label above a heading.",
+        "section": "typography"
+      },
+      {
+        "name": "The Printed Status Rule",
+        "body": "Status is a line of label text after a `> ` prompt, in uppercase condensed caps, never a pill or badge.",
+        "section": "typography"
+      },
+      {
+        "name": "The Objects Cast Shadows Rule",
+        "body": "If it would not exist as a physical thing in the box (a cartridge, a printed sheet, a monitor, the slot), it sits flat on the blue. The `act` button is printed, not an object, and has no shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the SCREEN 0 Blue ground on every page and Border Blue for the bar, footer and the shelf slot.",
+      "Do put every project on a cartridge: plastic body, label stock, its band colour on top.",
+      "Do reserve TMS Dark Red for the single next action on a surface; on a cartridge that action is the label's red foot band, not a floating button.",
+      "Do frame every screenshot and video in black (6 to 8px) and render pixel art with `image-rendering: pixelated`.",
+      "Do keep all corners square and all rules one pixel.",
+      "Do write status as a printed `> ` label line in condensed caps.",
+      "Do copy `styles.css` to the three project sites whenever it changes, and keep the files identical.",
+      "Do respect `prefers-reduced-motion`: lifts and transitions switch off."
+    ],
+    "donts": [
+      "Don't round a corner or add a pill, badge or chip.",
+      "Don't use red for anything that is not an action, or a band colour for text.",
+      "Don't set sentences, headings or labels above headings in Silkscreen.",
+      "Don't add shadows to content printed on the blue; only objects cast them.",
+      "Don't return to the dark, neon or GitHub-like retro landing this world replaced."
+    ]
+  }
+}
