@@ -1,6 +1,6 @@
 # Cezar's MSX workshop
 
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=flat&logo=buymeacoffee&logoColor=000000)](https://buymeacoffee.com/wagenheimer)
 
 Source of **[msx.wagenheimer.com](https://msx.wagenheimer.com/)**, the home of my MSX projects.
 
